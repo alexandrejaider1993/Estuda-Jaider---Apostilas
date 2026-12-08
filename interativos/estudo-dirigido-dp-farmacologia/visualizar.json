@@ -1,0 +1,287 @@
+{
+  "versao": 1,
+  "diagramas": [
+    {
+      "id": "arvore-farma-dp",
+      "tipo": "arvore",
+      "titulo": "Mapa Geral · Estudo Dirigido DP de Farmacologia (14 Blocos)",
+      "capitulo": "",
+      "resumo": "Visão panorâmica dos 4 capítulos e 14 blocos cobrindo as 40 questões.",
+      "fonte": "Estudo Dirigido DP medicina + Aulas 10 a 15",
+      "dados": {
+        "raiz": {
+          "t": "Farmacologia DP (Q1–Q40)",
+          "det": "Cardiovascular, Hemostasia, Renal/Diuréticos e Diabetes Mellitus.",
+          "filhos": [
+            { "t": "1. Cardio e HAS (Q1–Q19)", "det": "Autonômico/Barorreflexo (b1), BCCa²⁺ (b2), SRAA/IECA (b3), β-Bloq/Fluxo HAS (b4).", "ir": "b1" },
+            { "t": "2. Vasoativas e Ritmo (Q20–Q31)", "det": "Catecolaminas/Vasodilatadores (b5), Hemostasia (b6), Digoxina (b7), Antiarrítmicos/Angina (b8).", "ir": "b5" },
+            { "t": "3. Renal e Diuréticos (Q32–Q35)", "det": "Mecanismos/pH/K⁺ (b9), Osmóticos/IAC (b10), Alça/Tiazídicos/Poupadores (b11).", "ir": "b9" },
+            { "t": "4. Diabetes Mellitus (Q36–Q40)", "det": "Sinais/Síntese/Secreção (b12), Tecidos/SU/Metformina/Glitazonas (b13), Incretinas/SGLT2 (b14).", "ir": "b12" }
+          ]
+        }
+      }
+    },
+    {
+      "id": "fluxo-secrecao-insulina",
+      "tipo": "fluxo",
+      "titulo": "Fluxo Celular: Secreção da Insulina na Célula β (Q38)",
+      "capitulo": "c4",
+      "resumo": "Etapas metabólicas e iônicas da liberação de insulina pós-prandial.",
+      "fonte": "Aula 14 (Parte 03) · Questão 38",
+      "dados": {
+        "passos": [
+          { "t": "Entrada de glicose via GLUT2", "det": "Glicoquinase fosforila glicose e inicia glicólise.", "ir": "b12" },
+          { "t": "Aumento de ATP/ADP fecha K⁺-ATP", "det": "Retenção intracelular de K⁺ despolariza a membrana.", "ir": "b12" },
+          { "t": "Abertura de canais de Ca²⁺", "det": "Influxo de Ca²⁺ dependente de voltagem.", "ir": "b12" },
+          { "t": "Exocitose de insulina + peptídeo C", "det": "Liberação equimolar dos grânulos com Zn²⁺.", "ir": "b12" }
+        ]
+      }
+    },
+    {
+      "id": "mapa-b1", "tipo": "mapa", "bloco": "b1", "capitulo": "c1",
+      "titulo": "Mapa Conceitual · Autonômico, Barorreflexo e PA (Q1–Q4)",
+      "resumo": "Simpático, vago, arco reflexo e medidas de estilo de vida.",
+      "fonte": "Aulas 10 e 11 · Q1 a Q4",
+      "dados": {
+        "conceitos": [
+          { "id": "b1-s", "t": "Simpático (β1 / α1)", "det": "Eleva FC, condução AV, força cardíaca e RVP." },
+          { "id": "b1-v", "t": "Vago (X par · M2)", "det": "Reduz FC e condução AV sem afetar força ventricular." },
+          { "id": "b1-b", "t": "Barorreflexo (NTS)", "det": "Seio carotídeo (IX) e arco aórtico (X) ajustam a PA em segundos." },
+          { "id": "b1-m", "t": "Estilo de Vida", "det": "Peso, dieta DASH, ↓Na⁺, exercício e sono reduzem PAS." }
+        ],
+        "ligacoes": [
+          { "de": ["b1-b"], "para": ["b1-s"], "frase": "ativa ou inibe" },
+          { "de": ["b1-b"], "para": ["b1-v"], "frase": "modula tônus de" },
+          { "de": ["b1-m"], "para": ["b1-s"], "frase": "reduz sobrecarga sobre" }
+        ]
+      }
+    },
+    {
+      "id": "mapa-b2", "tipo": "mapa", "bloco": "b2", "capitulo": "c1",
+      "titulo": "Mapa Conceitual · Ca²⁺ e BCCa²⁺ (Q5–Q7)",
+      "resumo": "Papel do Ca²⁺ e seletividade de di-hidropiridínicos vs. não di-hidropiridínicos.",
+      "fonte": "Aulas 10 e 11 · Q5 a Q7",
+      "dados": {
+        "conceitos": [
+          { "id": "b2-ca", "t": "Canais Ca²⁺ Tipo L", "det": "Acoplam contração cardíaca/vascular e ritmo nodal." },
+          { "id": "b2-dh", "t": "Di-hidropiridínicos (Anlodipino)", "det": "Vaso-seletivos; dilatam arteríolas (edema maleolar)." },
+          { "id": "b2-nd", "t": "Verapamil e Diltiazem", "det": "Cardio-seletivos; deprimem nós SA e AV." },
+          { "id": "b2-at", "t": "4 Ações na Aterosclerose", "det": "↓Proliferação lisa, ↓oxidação LDL, ↓adesão, ↓estresse." }
+        ],
+        "ligacoes": [
+          { "de": ["b2-dh"], "para": ["b2-ca"], "frase": "bloqueia nas arteríolas" },
+          { "de": ["b2-nd"], "para": ["b2-ca"], "frase": "bloqueia no coração" },
+          { "de": ["b2-ca"], "para": ["b2-at"], "frase": "quando bloqueado reduz" }
+        ]
+      }
+    },
+    {
+      "id": "mapa-b3", "tipo": "mapa", "bloco": "b3", "capitulo": "c1",
+      "titulo": "Mapa Conceitual · SRAA, Renina e IECAs (Q8–Q11)",
+      "resumo": "Eixo hormonal, regulação da renina e mecanismo da tosse seca.",
+      "fonte": "Aula 11 · Q8 a Q11",
+      "dados": {
+        "conceitos": [
+          { "id": "b3-ren", "t": "Renina (4+ / 4−)", "det": "Estimulada por ↓PA, ↓NaCl, β1, PGs; inibida por ↑PA, ↑NaCl, β-bloq, AINEs." },
+          { "id": "b3-ang", "t": "Angiotensina II (AT1)", "det": "Vasoconstrição (eferente), aldosterona, ADH e remodelamento." },
+          { "id": "b3-iec", "t": "IECA (ECA = Cininase II)", "det": "↓Ang II + ↑bradicinina (tosse seca / angioedema); contraindicado na gestação." }
+        ],
+        "ligacoes": [
+          { "de": ["b3-ren"], "para": ["b3-ang"], "frase": "inicia cascata até" },
+          { "de": ["b3-iec"], "para": ["b3-ang"], "frase": "bloqueia síntese de" }
+        ]
+      }
+    },
+    {
+      "id": "mapa-b4", "tipo": "mapa", "bloco": "b4", "capitulo": "c1",
+      "titulo": "Mapa Conceitual · β-Bloqueadores, Metildopa e HAS (Q12–Q19)",
+      "resumo": "5 proteções miocárdicas, gestação, HPB, vasodilatadores e fluxograma.",
+      "fonte": "Aula 11 · Q12 a Q19",
+      "dados": {
+        "conceitos": [
+          { "id": "b4-bb", "t": "β-Bloqueadores (5 Proteções)", "det": "↓O₂, ↑diástole, antiarrítmico, ↓renina e ↓remodelamento." },
+          { "id": "b4-met", "t": "Metildopa (α2 Central)", "det": "Escolha na gestação; vigiar sedação e anemia hemolítica." },
+          { "id": "b4-av", "t": "α1-Bloq e Hidralazina", "det": "α1-bloq na HPB; hidralazina pede β-bloq + diurético." },
+          { "id": "b4-fl", "t": "Fluxograma da HAS", "det": "IECA/BRA + BCCa²⁺ ou Tiazídico → Tríplice → Espironolactona (proibir IECA+BRA)." }
+        ],
+        "ligacoes": [
+          { "de": ["b4-bb"], "para": ["b4-av"], "frase": "anula taquicardia reflexa de" },
+          { "de": ["b4-met"], "para": ["b4-fl"], "frase": "substitui IECA/BRA na gestação em" }
+        ]
+      }
+    },
+    {
+      "id": "mapa-b5", "tipo": "mapa", "bloco": "b5", "capitulo": "c2",
+      "titulo": "Mapa Conceitual · Catecolaminas e Vasodilatadores IV (Q20–Q23)",
+      "resumo": "Seletividade por dose e escolha em cada choque.",
+      "fonte": "Aula 12 · Q20 a Q23",
+      "dados": {
+        "conceitos": [
+          { "id": "b5-adr", "t": "Adrenalina", "det": "Baixa dose β2/β1; alta dose α1 (anafilaxia e PCR)." },
+          { "id": "b5-nor", "t": "Noradrenalina (α1 > β1)", "det": "Choque séptico; risco de necrose de extremidades." },
+          { "id": "b5-dob", "t": "Dopamina e Dobutamina", "det": "Dopamina (D1/β1/α1); Dobutamina (β1, choque cardiogênico)." },
+          { "id": "b5-nit", "t": "Nitroprussiato / Nitroglicerina", "det": "Liberam NO (GMPc); risco de cianeto no nitroprussiato." }
+        ],
+        "ligacoes": [
+          { "de": ["b5-adr"], "para": ["b5-nor"], "frase": "difere em ação β2 de" },
+          { "de": ["b5-dob"], "para": ["b5-nit"], "frase": "associa-se na IC aguda com" }
+        ]
+      }
+    },
+    {
+      "id": "mapa-b6", "tipo": "mapa", "bloco": "b6", "capitulo": "c2",
+      "titulo": "Mapa Conceitual · Antiagregantes, Anticoagulantes e Fibrinolíticos (Q24–Q28)",
+      "resumo": "Etapas da hemostasia e exames de controle.",
+      "fonte": "Aula 12 · Q24 a Q28",
+      "dados": {
+        "conceitos": [
+          { "id": "b6-aa", "t": "AAS e Clopidogrel", "det": "COX-1 irreversível (7–10d) e receptor P2Y12." },
+          { "id": "b6-hp", "t": "HNF (TTPa) e HBPM", "det": "Ativam antitrombina III (IIa/Xa); risco de HIT." },
+          { "id": "b6-vf", "t": "Varfarina (INR) e DOACs", "det": "Vitamina K redutase vs. inibição direta de IIa/Xa." },
+          { "id": "b6-fb", "t": "Fibrinolíticos (Alteplase)", "det": "Plasminogênio → plasmina (risco de AVC hemorrágico)." }
+        ],
+        "ligacoes": [
+          { "de": ["b6-aa"], "para": ["b6-hp"], "frase": "soma-se na SCA com" },
+          { "de": ["b6-hp"], "para": ["b6-vf"], "frase": "faz ponte inicial para" },
+          { "de": ["b6-fb"], "para": ["b6-vf"], "frase": "lisa trombo pronto diferente de" }
+        ]
+      }
+    },
+    {
+      "id": "mapa-b7", "tipo": "mapa", "bloco": "b7", "capitulo": "c2",
+      "titulo": "Mapa Conceitual · Digoxina e Toxicidade (Q29)",
+      "resumo": "Bomba Na⁺/K⁺-ATPase, inotropismo e interação com hipocalemia.",
+      "fonte": "Aula 13 · Q29",
+      "dados": {
+        "conceitos": [
+          { "id": "b7-na", "t": "Inibe Na⁺/K⁺-ATPase", "det": "Eleva Na⁺ᵢ e reduz troca Na⁺/Ca²⁺." },
+          { "id": "b7-ca", "t": "↑Ca²⁺ + Tônus Vagal", "det": "Aumenta inotropismo na IC e reduz condução AV na FA." },
+          { "id": "b7-tox", "t": "Intoxicação Digitálica", "det": "Hipocalemia (furosemida) e amiodarona/verapamil → náuseas, xantopsia e arritmias." }
+        ],
+        "ligacoes": [
+          { "de": ["b7-na"], "para": ["b7-ca"], "frase": "resulta em" },
+          { "de": ["b7-na"], "para": ["b7-tox"], "frase": "em hipocalemia gera" }
+        ]
+      }
+    },
+    {
+      "id": "mapa-b8", "tipo": "mapa", "bloco": "b8", "capitulo": "c2",
+      "titulo": "Mapa Conceitual · Antiarrítmicos e Antianginosos (Q30–Q31)",
+      "resumo": "Classes de Vaughan-Williams e equilíbrio de oxigênio.",
+      "fonte": "Aula 13 · Q30 e Q31",
+      "dados": {
+        "conceitos": [
+          { "id": "b8-vw", "t": "Vaughan-Williams (I–IV)", "det": "I: Na⁺ (lidocaína), II: β, III: K⁺ (amiodarona), IV: Ca²⁺ (verapamil)." },
+          { "id": "b8-nit", "t": "Nitratos (Angina)", "det": "Venodilatação → ↓pré-carga (proibido + sildenafila/tadalafila)." },
+          { "id": "b8-bb", "t": "β-Bloq e BCCa²⁺", "det": "Reduzem demanda de O₂, pós-carga e espasmo coronariano." }
+        ],
+        "ligacoes": [
+          { "de": ["b8-vw"], "para": ["b8-bb"], "frase": "compartilha Classes II e IV com" },
+          { "de": ["b8-nit"], "para": ["b8-bb"], "frase": "complementa redução de O₂ de" }
+        ]
+      }
+    },
+    {
+      "id": "mapa-b9", "tipo": "mapa", "bloco": "b9", "capitulo": "c3",
+      "titulo": "Mapa Conceitual · Mecanismos Renais e pH/K⁺ (Q32–Q33)",
+      "resumo": "Filtração, reabsorção, secreção, tampões e transporte OAT/OCT.",
+      "fonte": "Aulas 13 e 14 · Q32 e Q33",
+      "dados": {
+        "conceitos": [
+          { "id": "b9-eq", "t": "Filtração − Reabsorção + Secreção", "det": "Recupera 99% de Na⁺/H₂O e 100% da glicose." },
+          { "id": "b9-ph", "t": "Equilíbrio Ácido-Base", "det": "Reabsorve HCO₃⁻ proximal e secreta H⁺ tamponado (fosfato/NH₃)." },
+          { "id": "b9-ko", "t": "Potássio e OAT/OCT", "det": "K⁺ no coletor (aldosterona); OAT secreta ácido úrico e diuréticos." }
+        ],
+        "ligacoes": [
+          { "de": ["b9-eq"], "para": ["b9-ph"], "frase": "sustenta controle de pH em" },
+          { "de": ["b9-eq"], "para": ["b9-ko"], "frase": "regula eletrólitos e gota via" }
+        ]
+      }
+    },
+    {
+      "id": "mapa-b10", "tipo": "mapa", "bloco": "b10", "capitulo": "c3",
+      "titulo": "Mapa Conceitual · Classificação, Manitol e Acetazolamida (Q34, Q35a–b)",
+      "resumo": "Potência natriurética e diuréticos proximais.",
+      "fonte": "Aula 14 · Q34 e Q35a–b",
+      "dados": {
+        "conceitos": [
+          { "id": "b10-pot", "t": "Potência (Fração Na⁺)", "det": "Alça (>15%) > Tiazídico (5–10%) > Poupador/IAC (<5%)." },
+          { "id": "b10-man", "t": "Manitol (Osmótico)", "det": "Inerte; IV para edema cerebral e glaucoma (cuidado na IC)." },
+          { "id": "b10-iac", "t": "Acetazolamida (IAC)", "det": "Bloqueia HCO₃⁻ proximal → urina alcalina e acidose metabólica." }
+        ],
+        "ligacoes": [
+          { "de": ["b10-man"], "para": ["b10-pot"], "frase": "atua por osmose diferente de" },
+          { "de": ["b10-iac"], "para": ["b10-pot"], "frase": "ocupa a faixa fraca (<5%) em" }
+        ]
+      }
+    },
+    {
+      "id": "mapa-b11", "tipo": "mapa", "bloco": "b11", "capitulo": "c3",
+      "titulo": "Mapa Conceitual · Alça, Tiazídicos e Poupadores de K⁺ (Q35c–e)",
+      "resumo": "Alvos tubulares, cálcio, cãibra e hipercalemia.",
+      "fonte": "Aula 14 · Q35c–e",
+      "dados": {
+        "conceitos": [
+          { "id": "b11-fur", "t": "Furosemida (Alça · NKCC2)", "det": "Edema agudo/IC; perde K⁺ (cãibra), Mg²⁺, Ca²⁺; ototoxicidade." },
+          { "id": "b11-hct", "t": "Tiazídicos (TCD · NCC)", "det": "HAS e cálculos; retém Ca²⁺; gota e hiperglicemia." },
+          { "id": "b11-pou", "t": "Espironolactona / Amilorida", "det": "Coletor; hipercalemia; espiro dá ginecomastia." }
+        ],
+        "ligacoes": [
+          { "de": ["b11-fur"], "para": ["b11-hct"], "frase": "tem efeito oposto no Ca²⁺ frente a" },
+          { "de": ["b11-fur"], "para": ["b11-pou"], "frase": "compensa perda de K⁺ com" }
+        ]
+      }
+    },
+    {
+      "id": "mapa-b12", "tipo": "mapa", "bloco": "b12", "capitulo": "c4",
+      "titulo": "Mapa Conceitual · Sinais do DM, Síntese e Secreção de Insulina (Q36–Q38)",
+      "resumo": "Limiar renal, peptídeo C e cascata elétrica da célula β.",
+      "fonte": "Aula 14 · Q36 a Q38",
+      "dados": {
+        "conceitos": [
+          { "id": "b12-sin", "t": "Sinais (>180 mg/dL)", "det": "Glicosúria osmótica → poliúria, polidipsia, polifagia e perda de peso." },
+          { "id": "b12-mat", "t": "Maturação (Zn²⁺)", "det": "Pré-pró → pró → insulina + peptídeo C equimolar." },
+          { "id": "b12-sec", "t": "Cascata Secretória", "det": "GLUT2 → ↑ATP → fecha K⁺-ATP → abre Ca²⁺ → exocitose." }
+        ],
+        "ligacoes": [
+          { "de": ["b12-mat"], "para": ["b12-sec"], "frase": "é liberada por" },
+          { "de": ["b12-sec"], "para": ["b12-sin"], "frase": "quando falha gera" }
+        ]
+      }
+    },
+    {
+      "id": "mapa-b13", "tipo": "mapa", "bloco": "b13", "capitulo": "c4",
+      "titulo": "Mapa Conceitual · Tecidos-Alvo e Antidiabéticos Clássicos (Q39, Q40a–d, h)",
+      "resumo": "GLUT4, secretagogos, metformina e glitazonas.",
+      "fonte": "Aulas 14 e 15 · Q39 e Q40a–d, h",
+      "dados": {
+        "conceitos": [
+          { "id": "b13-tec", "t": "Fígado, Músculo e Adiposo", "det": "↓Gliconeogênese; ↑GLUT4 muscular/adiposo; ↓lipólise." },
+          { "id": "b13-su", "t": "Sulfonilureias e Glinidas", "det": "Fecham K⁺-ATP (hipoglicemia); clorpropamida dá antabus." },
+          { "id": "b13-met", "t": "Metformina e Glitazonas", "det": "Metformina (1ª escolha, AMPK); Glitazonas (PPAR-γ, edema/IC)." }
+        ],
+        "ligacoes": [
+          { "de": ["b13-su"], "para": ["b13-tec"], "frase": "fornece mais insulina para" },
+          { "de": ["b13-met"], "para": ["b13-tec"], "frase": "reduz produção hepática em" }
+        ]
+      }
+    },
+    {
+      "id": "mapa-b14", "tipo": "mapa", "bloco": "b14", "capitulo": "c4",
+      "titulo": "Mapa Conceitual · Incretinas e Inibidores de SGLT2 (Q40e–g)",
+      "resumo": "Secreção glicose-dependente, saciedade e proteção cardiorrenal.",
+      "fonte": "Aula 15 · Q40e–g",
+      "dados": {
+        "conceitos": [
+          { "id": "b14-dpp", "t": "Gliptinas (iDPP-4)", "det": "Preservam GLP-1 endógeno; peso neutro e sem hipoglicemia." },
+          { "id": "b14-glp", "t": "Análogos de GLP-1", "det": "Retardam esvaziamento gástrico, saciedade, ↓↓peso e proteção CV." },
+          { "id": "b14-sg", "t": "Inibidores de SGLT2", "det": "Glicosúria proximal + proteção cardiorrenal; risco de *Candida* e ITU." }
+        ],
+        "ligacoes": [
+          { "de": ["b14-dpp"], "para": ["b14-glp"], "frase": "atua na mesma via incretínica de" },
+          { "de": ["b14-glp"], "para": ["b14-sg"], "frase": "soma proteção cardiovascular com" }
+        ]
+      }
+    }
+  ]
+}

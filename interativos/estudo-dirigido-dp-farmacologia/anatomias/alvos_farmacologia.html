@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Alvos Terapêuticos: Vaso/SRAA, Néfron e Célula Beta</title>
+<style>
+  :root {
+    --bg: #f8fafc; --card: #ffffff; --ink: #0f172a; --muted: #475569;
+    --line: #e2e8f0; --accent: #2b4f7e; --accent-soft: #eef3f9;
+    --danger: #a8322d; --danger-soft: #fbefee;
+    --warn: #9a7609; --warn-soft: #fbf4dc;
+    --ok: #3d7a5a; --ok-soft: #edf6f0;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: Inter, system-ui, -apple-system, sans-serif; background: transparent; color: var(--ink); padding: 6px; }
+  .wrap { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 16px; }
+  .tabs { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 12px; }
+  .tab { border: 1px solid var(--line); background: var(--bg); color: var(--ink); padding: 6px 10px; border-radius: 9px; font-size: 12px; font-weight: 600; cursor: pointer; transition: .15s; }
+  .tab:hover { border-color: var(--accent); color: var(--accent); }
+  .tab.active { background: var(--accent); color: #fff; border-color: var(--accent); }
+  .grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 16px; align-items: stretch; }
+  @media (max-width: 740px) { .grid { grid-template-columns: 1fr; } }
+  .stage { background: #f1f5f9; border: 1px solid var(--line); border-radius: 14px; padding: 10px; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  svg { width: 100%; max-width: 420px; height: auto; display: block; }
+  .part { cursor: pointer; transition: opacity .15s, filter .15s; }
+  .part:hover { filter: brightness(0.93); }
+  .info { display: flex; flex-direction: column; gap: 10px; }
+  .badge { display: inline-block; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; padding: 4px 9px; border-radius: 999px; width: fit-content; }
+  .b-ok { background: var(--ok-soft); color: var(--ok); }
+  .b-warn { background: var(--warn-soft); color: var(--warn); }
+  .b-danger { background: var(--danger-soft); color: var(--danger); }
+  .b-accent { background: var(--accent-soft); color: var(--accent); }
+  h3 { font-size: 16px; line-height: 1.3; color: var(--ink); }
+  p { font-size: 13.5px; line-height: 1.55; color: var(--muted); text-align: justify; }
+  .cards { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+  .mini { background: var(--bg); border: 1px solid var(--line); border-radius: 10px; padding: 9px 10px; }
+  .mini b { display: block; font-size: 12px; text-transform: uppercase; letter-spacing: .03em; color: var(--accent); margin-bottom: 3px; }
+  .mini span { font-size: 12.5px; line-height: 1.4; color: var(--ink); display: block; }
+  .pearl { background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 8px; padding: 9px 11px; font-size: 12.5px; line-height: 1.45; color: #1e3a5f; text-align: justify; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="tabs" role="tablist">
+    <button class="tab active" data-id="coracao">1. Coração e Vaso (Q1–Q31)</button>
+    <button class="tab" data-id="nefron-prox">2. Túbulo Proximal e Alça (Q32–Q35)</button>
+    <button class="tab" data-id="nefron-dist">3. TCD e Coletor (Q34–Q35)</button>
+    <button class="tab" data-id="celula-beta">4. Célula β Pancreática (Q37–Q40)</button>
+  </div>
+  <div class="grid">
+    <div class="stage">
+      <svg viewBox="0 0 420 310" role="img" aria-label="Esquema dos alvos cardiovasculares, renais e pancreáticos">
+        <rect x="0" y="0" width="420" height="310" rx="12" fill="#f8fafc"/>
+        <!-- Bloco 1: Coração / Vaso -->
+        <g class="part" data-id="coracao">
+          <rect x="18" y="20" width="180" height="125" rx="14" fill="#fbefee" stroke="#a8322d" stroke-width="2"/>
+          <path d="M90,52 C78,36 52,44 54,68 C56,88 90,108 90,108 C90,108 124,88 126,68 C128,44 102,36 90,52 Z" fill="#f87171" stroke="#991b1b" stroke-width="1.8"/>
+          <text x="108" y="132" font-size="12" font-weight="700" text-anchor="middle" fill="#7f1d1d">Coração e Vaso (β1 / α1 / Ca²⁺)</text>
+        </g>
+        <!-- Bloco 2: Túbulo Proximal e Alça -->
+        <g class="part" data-id="nefron-prox">
+          <rect x="218" y="20" width="184" height="125" rx="14" fill="#edf6f0" stroke="#3d7a5a" stroke-width="2"/>
+          <path d="M244,54 C244,38 268,38 268,54 C268,68 250,74 256,92 L262,114 C264,122 280,122 282,114 L288,70" fill="none" stroke="#166534" stroke-width="6" stroke-linecap="round"/>
+          <text x="310" y="64" font-size="12" font-weight="600" fill="#166534">Proximal (IAC/SGLT2)</text>
+          <text x="310" y="96" font-size="12" font-weight="600" fill="#166534">Alça (NKCC2 · Furo)</text>
+          <text x="310" y="132" font-size="12" font-weight="700" text-anchor="middle" fill="#14532d">Néfron Proximal e Alça</text>
+        </g>
+        <!-- Bloco 3: TCD e Coletor -->
+        <g class="part" data-id="nefron-dist">
+          <rect x="218" y="165" width="184" height="125" rx="14" fill="#eef3f9" stroke="#2b4f7e" stroke-width="2"/>
+          <path d="M248,200 C272,188 294,210 318,202 L326,262" fill="none" stroke="#1d4ed8" stroke-width="6" stroke-linecap="round"/>
+          <text x="335" y="210" font-size="12" font-weight="600" fill="#1e3a8a">TCD (NCC)</text>
+          <text x="335" y="242" font-size="12" font-weight="600" fill="#1e3a8a">Coletor (ENaC)</text>
+          <text x="310" y="278" font-size="12" font-weight="700" text-anchor="middle" fill="#1e3a8a">Néfron Distal (Tiazídico / K⁺)</text>
+        </g>
+        <!-- Bloco 4: Célula Beta -->
+        <g class="part" data-id="celula-beta">
+          <rect x="18" y="165" width="180" height="125" rx="14" fill="#fbf4dc" stroke="#9a7609" stroke-width="2"/>
+          <circle cx="96" cy="222" r="34" fill="#fde68a" stroke="#b45309" stroke-width="2"/>
+          <circle cx="96" cy="222" r="10" fill="#f59e0b"/>
+          <text x="150" y="205" font-size="12" font-weight="600" fill="#92400e">GLUT2</text>
+          <text x="150" y="232" font-size="12" font-weight="600" fill="#92400e">K⁺-ATP</text>
+          <text x="108" y="278" font-size="12" font-weight="700" text-anchor="middle" fill="#78350f">Célula β (Insulina / SU)</text>
+        </g>
+      </svg>
+    </div>
+    <div class="info" id="info-panel"></div>
+  </div>
+</div>
+<script>
+const DATA = {
+  coracao: {
+    badge: 'b-danger', badgeTxt: 'Cardiovascular & Hemostasia',
+    title: '1. Coração, Vasos e Eixo SRAA (Q1–Q31)',
+    desc: 'Integra controle autonômico (β1 no coração, α1 nos vasos, vago M2), barorreflexo agudo, canais de Ca²⁺ tipo L, produção de Angiotensina II e cascata da coagulação.',
+    c1k: 'Anti-hipertensivos', c1v: 'IECA (bradicinina), BRA, BCCa²⁺ (anlodipino/verapamil), β-bloq (5 proteções), metildopa.',
+    c2k: 'Emergência & Coagulação', c2v: 'Catecolaminas por dose, HNF/HBPM (antitrombina III), varfarina (INR), digoxina (Na⁺/K⁺-ATPase).',
+    pearl: 'Nunca associe IECA + BRA (duplo bloqueio aumenta risco renal e hipercalemia); nunca dê furosemida + digoxina sem vigiar potássio.'
+  },
+  'nefron-prox': {
+    badge: 'b-ok', badgeTxt: 'Alta Potência & Proximal',
+    title: '2. Túbulo Proximal e Alça de Henle (Q32–Q35)',
+    desc: 'No túbulo proximal ocorrem reabsorção maciça de Na⁺, glicose (SGLT2) e bicarbonato (anidrase carbônica). Na alça ascendente espessa atua o cotransportador NKCC2.',
+    c1k: 'Furosemida (Alça)', c1v: 'Potência máxima (>15% Na⁺); causa hipocalemia, hipomagnesemia, ototoxicidade e hipercalciúria.',
+    c2k: 'Manitol & Acetazolamida', c2v: 'Manitol reduz edema cerebral/glaucoma; acetazolamida alcaliniza urina e causa acidose metabólica.',
+    pearl: 'Inibidores de SGLT2 (dapagliflozina/empagliflozina) também atuam no túbulo proximal bloqueando a reabsorção de glicose e sódio.'
+  },
+  'nefron-dist': {
+    badge: 'b-accent', badgeTxt: 'Ajuste Fino & Potássio',
+    title: '3. Túbulo Contorcido Distal e Coletor (Q34–Q35)',
+    desc: 'O TCD reabsorve cerca de 5% a 10% do Na⁺ via NCC; o túbulo coletor realiza o ajuste fino sob influência da aldosterona, trocando Na⁺ por K⁺ e H⁺.',
+    c1k: 'Tiazídicos (HCTZ)', c1v: 'Potência moderada; retêm cálcio (úteis na osteoporose/cálculos) e elevam ácido úrico e glicemia.',
+    c2k: 'Poupadores de K⁺', c2v: 'Espironolactona (antagonista aldosterona) e amilorida/triantereno (ENaC); risco de hipercalemia.',
+    pearl: 'Tiazídicos são primeira linha na HAS crônica e reduzem calciúria, ao contrário da furosemida que aumenta a perda urinária de cálcio.'
+  },
+  'celula-beta': {
+    badge: 'b-warn', badgeTxt: 'Endocrinologia & DM2',
+    title: '4. Célula β Pancreática e Eixo Incretínico (Q36–Q40)',
+    desc: 'A glicose entra por GLUT2, eleva ATP/ADP, fecha o canal K⁺-ATP, despolariza a membrana, abre canais de Ca²⁺ e promove exocitose de insulina + peptídeo C.',
+    c1k: 'Secretagogos', c1v: 'Sulfonilureias e glinidas fecham K⁺-ATP (risco de hipoglicemia); gliptinas e GLP-1 atuam via incretinas.',
+    c2k: 'Sensibilizadores', c2v: 'Metformina reduz gliconeogênese hepática (AMPK); glitazonas ativam PPAR-γ (retenção hídrica).',
+    pearl: 'Sulfonilureias e glinidas exigem células β viáveis; metformina é primeira escolha no DM2 e não causa hipoglicemia isolada.'
+  }
+};
+
+const panel = document.getElementById('info-panel');
+const tabs = document.querySelectorAll('.tab');
+const parts = document.querySelectorAll('.part');
+
+function selectPart(id) {
+  const d = DATA[id];
+  if (!d) return;
+  tabs.forEach(t => t.classList.toggle('active', t.dataset.id === id));
+  parts.forEach(p => { p.style.opacity = p.dataset.id === id ? '1' : '0.68'; });
+  panel.innerHTML = `
+    <span class="badge ${d.badge}">${d.badgeTxt}</span>
+    <h3>${d.title}</h3>
+    <p>${d.desc}</p>
+    <div class="cards">
+      <div class="mini"><b>${d.c1k}</b><span>${d.c1v}</span></div>
+      <div class="mini"><b>${d.c2k}</b><span>${d.c2v}</span></div>
+    </div>
+    <div class="pearl"><strong>Para a prova:</strong> ${d.pearl}</div>
+  `;
+}
+
+tabs.forEach(t => t.addEventListener('click', () => selectPart(t.dataset.id)));
+parts.forEach(p => p.addEventListener('click', () => selectPart(p.dataset.id)));
+selectPart('coracao');
+</script>
+</body>
+</html>

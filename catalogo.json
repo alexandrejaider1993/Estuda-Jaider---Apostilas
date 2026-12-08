@@ -534,6 +534,475 @@
       ]
     },
     {
+      "pasta": "estudo-dirigido-dp-farmacologia",
+      "titulo": "Estudo Dirigido DP · Farmacologia",
+      "subtitulo": "",
+      "disciplina": "Farmacologia",
+      "periodo": "",
+      "prova": "",
+      "data_aula": "",
+      "capitulos": [],
+      "contagem": {},
+      "url": "/interativos/estudo-dirigido-dp-farmacologia/index.html",
+      "capa": "/interativos/estudo-dirigido-dp-farmacologia/capa.png",
+      "modificado": 1796765133,
+      "chave_local": "estudo-dirigido-dp-farmacologia-v6",
+      "conceitos": [
+        {
+          "id": "controle-autonomico-coracao",
+          "nome": "Controle Autonômico sobre o Coração e Vasos (Q1)"
+        },
+        {
+          "id": "barorreflexo-pa",
+          "nome": "Mecanismo do Barorreflexo no Controle da PA (Q2)"
+        },
+        {
+          "id": "fatores-estilo-vida-pa",
+          "nome": "Fatores Modificáveis, Não Modificáveis e Estilo de Vida (Q3–Q4)"
+        },
+        {
+          "id": "papel-calcio-scv",
+          "nome": "Papel do Ca²⁺ na Atividade Cardiovascular (Q5)"
+        },
+        {
+          "id": "classificacao-bcca",
+          "nome": "Classificação Química e Clínica dos BCCa²⁺ (Q6)"
+        },
+        {
+          "id": "indicacoes-bcca-aterosclerose",
+          "nome": "Indicações Clínicas dos BCCa²⁺ e 4 Ações na Aterosclerose (Q7)"
+        },
+        {
+          "id": "sraa-acoes-ang2",
+          "nome": "Eixo SRAA e Ações da Angiotensina II (Q8)"
+        },
+        {
+          "id": "regulacao-renina",
+          "nome": "Fatores que Estimulam e Inibem a Renina (Q9)"
+        },
+        {
+          "id": "iecas-tosse-efeitos",
+          "nome": "IECAs: Mecanismo, Tosse por Bradicinina, Indicações e Efeitos (Q10–Q11)"
+        },
+        {
+          "id": "betabloqueadores-5-protecoes",
+          "nome": "β-Bloqueadores: Mecanismo, 5 Proteções, Cardiopatias e Efeitos (Q12–Q14)"
+        },
+        {
+          "id": "metildopa-alfa-vasodilatadores",
+          "nome": "Metildopa, α-Bloqueadores e Vasodilatadores Diretos (Q15–Q17)"
+        },
+        {
+          "id": "associacoes-fluxograma-has",
+          "nome": "Associações Anti-hipertensivas e Fluxograma da HAS (Q18–Q19)"
+        },
+        {
+          "id": "adrenalina-noradrenalina-doses",
+          "nome": "Adrenalina e Noradrenalina Segundo as Doses (Q20–Q21)"
+        },
+        {
+          "id": "dopamina-dobutamina-usos",
+          "nome": "Dopamina e Dobutamina: Doses, Usos e Riscos (Q22)"
+        },
+        {
+          "id": "vasodilatadores-parenterais",
+          "nome": "Vasodilatadores de Urgência: Mecanismo e Usos (Q23)"
+        },
+        {
+          "id": "antiagregantes-plaquetarios",
+          "nome": "Antiagregantes Plaquetários: AAS e Clopidogrel (Q24)"
+        },
+        {
+          "id": "heparinas-hnf-hbpm",
+          "nome": "Heparinas de Alto e Baixo Peso Molecular (Q25)"
+        },
+        {
+          "id": "varfarina-doacs-fibrinoliticos",
+          "nome": "Varfarina, DOACs e Fibrinolíticos (Q26–Q28)"
+        },
+        {
+          "id": "digoxina-mecanismo-bomba",
+          "nome": "Mecanismo Celular da Digoxina (Q29)"
+        },
+        {
+          "id": "digoxina-usos-interacoes",
+          "nome": "Usos Clínicos e Interações Medicamentosas da Digoxina (Q29)"
+        },
+        {
+          "id": "antiarritmicos-classes-vw",
+          "nome": "Classificação, Mecanismo e Usos dos Antiarrítmicos (Q30)"
+        },
+        {
+          "id": "antianginosos-oferta-demanda",
+          "nome": "Classificação, Mecanismo e Usos dos Antianginosos (Q31)"
+        },
+        {
+          "id": "processos-renais-basicos",
+          "nome": "Mecanismos Renais: Filtração, Reabsorção e Secreção (Q32)"
+        },
+        {
+          "id": "controle-renal-ph-potassio-organicos",
+          "nome": "Controle Renal do pH, Íon K⁺ e Moléculas Orgânicas (Q33)"
+        },
+        {
+          "id": "classificacao-sitio-potencia",
+          "nome": "Classificação por Sítio de Ação e Potência Natriurética (Q34)"
+        },
+        {
+          "id": "diureticos-osmoticos-manitol",
+          "nome": "Diuréticos Osmóticos: Manitol (Q35a)"
+        },
+        {
+          "id": "inibidores-anidrase-carbonica",
+          "nome": "Inibidores da Anidrase Carbônica: Acetazolamida (Q35b)"
+        },
+        {
+          "id": "diureticos-alca-furosemida",
+          "nome": "Diuréticos de Alça: Furosemida (Q35c)"
+        },
+        {
+          "id": "diureticos-tiazidicos-hctz",
+          "nome": "Diuréticos Tiazídicos: Hidroclorotiazida (Q35d)"
+        },
+        {
+          "id": "diureticos-poupadores-potassio",
+          "nome": "Poupadores de Potássio: Espironolactona e Amilorida (Q35e)"
+        },
+        {
+          "id": "sinais-sintomas-dm",
+          "nome": "Sinais e Sintomas do Diabetes Mellitus e Limiar Renal (Q36)"
+        },
+        {
+          "id": "sintese-armazenamento-insulina",
+          "nome": "Síntese e Armazenamento da Insulina e Peptídeo C (Q37)"
+        },
+        {
+          "id": "mecanismo-secretorio-insulina",
+          "nome": "Mecanismo Secretório da Insulina na Célula β (Q38)"
+        },
+        {
+          "id": "acoes-insulina-tecidos",
+          "nome": "Ações da Insulina no Fígado, Músculo e Tecido Adiposo (Q39)"
+        },
+        {
+          "id": "secretagogos-su-glinidas",
+          "nome": "Sulfonilureias e Glinidas: Mecanismo, Efeito Antabus e Riscos (Q40a, c)"
+        },
+        {
+          "id": "sensibilizadores-metformina-glitazonas",
+          "nome": "Biguanidas (Metformina) e Glitazonas (Q40b, d, h)"
+        },
+        {
+          "id": "gliptinas-idpp4",
+          "nome": "Gliptinas / Inibidores da DPP-4 (Q40e)"
+        },
+        {
+          "id": "analogos-glp1",
+          "nome": "Análogos do GLP-1 (Q40f)"
+        },
+        {
+          "id": "inibidores-sglt2",
+          "nome": "Inibidores do SGLT2 / Gliflozinas (Q40g)"
+        }
+      ],
+      "testes": [
+        {
+          "id": "t1",
+          "conceito": "controle-autonomico-coracao",
+          "nivel": 1,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t2",
+          "conceito": "barorreflexo-pa",
+          "nivel": 2,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t3",
+          "conceito": "fatores-estilo-vida-pa",
+          "nivel": 3,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t4",
+          "conceito": "papel-calcio-scv",
+          "nivel": 1,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t5",
+          "conceito": "classificacao-bcca",
+          "nivel": 2,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t6",
+          "conceito": "indicacoes-bcca-aterosclerose",
+          "nivel": 3,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t7",
+          "conceito": "sraa-acoes-ang2",
+          "nivel": 1,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t8",
+          "conceito": "regulacao-renina",
+          "nivel": 2,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t9",
+          "conceito": "iecas-tosse-efeitos",
+          "nivel": 3,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t10",
+          "conceito": "betabloqueadores-5-protecoes",
+          "nivel": 1,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t11",
+          "conceito": "metildopa-alfa-vasodilatadores",
+          "nivel": 2,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t12",
+          "conceito": "associacoes-fluxograma-has",
+          "nivel": 3,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t13",
+          "conceito": "adrenalina-noradrenalina-doses",
+          "nivel": 1,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t14",
+          "conceito": "dopamina-dobutamina-usos",
+          "nivel": 2,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t15",
+          "conceito": "vasodilatadores-parenterais",
+          "nivel": 3,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t16",
+          "conceito": "antiagregantes-plaquetarios",
+          "nivel": 1,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t17",
+          "conceito": "heparinas-hnf-hbpm",
+          "nivel": 2,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t18",
+          "conceito": "varfarina-doacs-fibrinoliticos",
+          "nivel": 3,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t19",
+          "conceito": "digoxina-mecanismo-bomba",
+          "nivel": 1,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t20",
+          "conceito": "digoxina-usos-interacoes",
+          "nivel": 2,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t21",
+          "conceito": "digoxina-usos-interacoes",
+          "nivel": 3,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t22",
+          "conceito": "antiarritmicos-classes-vw",
+          "nivel": 1,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t23",
+          "conceito": "antianginosos-oferta-demanda",
+          "nivel": 2,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t24",
+          "conceito": "antianginosos-oferta-demanda",
+          "nivel": 3,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t25",
+          "conceito": "processos-renais-basicos",
+          "nivel": 1,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t26",
+          "conceito": "controle-renal-ph-potassio-organicos",
+          "nivel": 2,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t27",
+          "conceito": "controle-renal-ph-potassio-organicos",
+          "nivel": 3,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t28",
+          "conceito": "classificacao-sitio-potencia",
+          "nivel": 1,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t29",
+          "conceito": "diureticos-osmoticos-manitol",
+          "nivel": 2,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t30",
+          "conceito": "inibidores-anidrase-carbonica",
+          "nivel": 3,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t31",
+          "conceito": "diureticos-tiazidicos-hctz",
+          "nivel": 1,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t32",
+          "conceito": "diureticos-alca-furosemida",
+          "nivel": 2,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t33",
+          "conceito": "diureticos-poupadores-potassio",
+          "nivel": 3,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t34",
+          "conceito": "sinais-sintomas-dm",
+          "nivel": 1,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t35",
+          "conceito": "sintese-armazenamento-insulina",
+          "nivel": 2,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t36",
+          "conceito": "mecanismo-secretorio-insulina",
+          "nivel": 3,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t37",
+          "conceito": "acoes-insulina-tecidos",
+          "nivel": 1,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t38",
+          "conceito": "secretagogos-su-glinidas",
+          "nivel": 2,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t39",
+          "conceito": "sensibilizadores-metformina-glitazonas",
+          "nivel": 3,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t40",
+          "conceito": "gliptinas-idpp4",
+          "nivel": 1,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t41",
+          "conceito": "analogos-glp1",
+          "nivel": 2,
+          "correta": 0,
+          "n_alt": 4
+        },
+        {
+          "id": "t42",
+          "conceito": "inibidores-sglt2",
+          "nivel": 3,
+          "correta": 0,
+          "n_alt": 4
+        }
+      ]
+    },
+    {
       "pasta": "mecanismos-de-acao-visao-geral-e-conceitos-inici",
       "titulo": "Mecanismos de ação, visão geral e conceitos iniciais",
       "subtitulo": "",
